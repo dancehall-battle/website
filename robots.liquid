@@ -2,28 +2,6 @@
 sitemapIgnore: true
 permalink: /robots.txt
 ---
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: Reflectionbot # https://knownagents.com/agents/reflectionbot
-Disallow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
+{% include "_robots.txt" %}
 
 Sitemap: {{ site.baseURL }}/sitemap.xml
